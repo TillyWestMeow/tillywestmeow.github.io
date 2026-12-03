@@ -44,7 +44,7 @@
     <!-- End Navbar -->
     <!-- Begin carousel -->
     <div class="row">
-        <div id="carouselExampleInterval" class="carousel slide" data-bs-autoplay="true">
+        <div id="carouselExampleInterval" class="carousel slide carousel-overlay" data-bs-autoplay="true">
             <div class="carousel-inner rounded-5">
                 <div class="carousel-item active" data-bs-interval="2000" style="height: 360px;">
                     <img src="Assets/rpg1.webp" class="d-block w-100" alt="...">
@@ -56,17 +56,23 @@
                     <img src="Assets/rpg3.png" class="d-block w-100" alt="...">
                 </div>
             </div>
-            <div class="d-flex justify-content-between align-items-center mt-3">
-                <button class="btn-icon btn-sm carousel-control-play-pause" type="button" data-bs-target="#carouselExampleInterval" aria-label="Pause" data-bs-pause-label="Pause" data-bs-play-label="Play">
+            <div class="carousel-overlay-controls">
+                    <button class="btn-icon btn-sm carousel-control-play-pause" type="button" data-bs-target="#carouselExampleInterval" aria-label="Pause" data-bs-pause-label="Pause" data-bs-play-label="Play">
                     <span class="carousel-icon-pause" aria-hidden="true"></span>
                     <span class="carousel-icon-play" aria-hidden="true"></span>
                 </button>
+            </div> 
+            <!-- <div class="d-flex justify-content-between align-items-center mt-3">
+                <button class="btn-icon btn-sm carousel-control-play-pause" type="button" data-bs-target="#carouselExampleInterval" aria-label="Pause" data-bs-pause-label="Pause" data-bs-play-label="Play">
+                    <span class="carousel-icon-pause" aria-hidden="true"></span>
+                    <span class="carousel-icon-play" aria-hidden="true"></span>
+                </button> -->
             </div>
         </div>
     </div>
     <footer class="bd-footer mt-auto p-3 bg-subtle-secondary text-white d-flex justify-content-center">
-        Bottom content
+        <p>&copy; Peter West</p>
     </footer>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script><script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
-
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script><script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    
 </body>
