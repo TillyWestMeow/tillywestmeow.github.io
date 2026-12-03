@@ -7,5 +7,20 @@
 
 
 body {
-    font-family: 'Nunito', Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-family: 'Nunito', Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; background-color:#e0ebff;
+}
+/* .mainContentContainer{
+background-color:#ffffff;
+width: 100%;
+margin: 0px;
+height:100%;} */
+.headerBG{
+    background-color: #ffffff;
+}
+.navbar {
+  --bs-navbar-hover-color: #66246e; /* New hover text color */
+  --bs-navbar-text-color: #813a81;
+  --bs-navbar-color: #813a81;        /* Default link color */
+  /* Hover & focus color */
+  --bs-navbar-active-color: #554769;
 }
